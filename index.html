@@ -1,11 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JS Homework 2</title>
-</head>
-<body>
-    
-</body>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 p-8">
+    <div class="max-w-4xl mx-auto">
+      <!-- header -->
+      <div class="bg-blue-500 text-white rounded-lg shadow-lg mb-8 p-6">
+        <h1 class="text-2xl mb-2">Javascript exercise</h1>
+      </div>
+
+      <!-- Bài 1 -->
+      <div class="bg-gray-100 rounded-lg shadow-lg p-6 mb-6">
+        <h1 class="text-lg font-bold">🏫 Quản lý tuyển sinh</h1>
+        <div class="bg-white p-4 rounded-lg m-2">
+          <h3>💡Gợi ý:</h3>
+          <ul style="list-style-type: disc" class="pl-8 pt-2">
+            <li>
+              Điểm chuẩn của hội đồng các bạn tự nhập thêm. Điểm chuẩn của 3 môn
+              thường tối đa 30đ. Nên có thể lấy các điểm chuẩn như sau: 30,25,29
+            </li>
+            <li>
+              Ô nhập khu vực, đối tượng có thể tạo bằng input, dropdown hoặc
+              radio.<br />
+              Nếu không thuộc khu vực hoặc đối tượng trong danh sách thì điểm
+              khu vực và điểm đối tượng sẽ là 0
+            </li>
+            <li>
+              Nếu có 1 trong 3 môn bị điểm 0 thì lặp tức cho rớt không cần kiểm
+              tra tổng điểm có lớn hơn hoặc bằng điểm chuẩn hay không
+            </li>
+          </ul>
+        </div>
+
+        <input
+          type="number"
+          placeholder="Điểm chuẩn"
+          id="inputScore1"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          list="areaList"
+          id="selLocation"
+          placeholder="Chọn khu vực"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+        <datalist id="areaList">
+          <option value="A"></option>
+          <option value="B"></option>
+          <option value="C"></option>
+          <option value="X"></option>
+        </datalist>
+
+        <input
+          list="objectList"
+          id="selObject"
+          placeholder="Chọn đối tượng"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+        <datalist id="objectList">
+          <option value="1"></option>
+          <option value="2"></option>
+          <option value="3"></option>
+          <option value="0"></option>
+        </datalist>
+
+        <input
+          type="number"
+          placeholder="Điểm môn thứ 1"
+          id="inputScore2"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Điểm môn thứ 2"
+          id="inputScore3"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Điểm môn thứ 3"
+          id="inputScore4"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <button
+          class="bg-blue-500 text-white px-4 py-2 m-2 rounded-md hover:bg-blue-800"
+          id="button-score"
+        >
+          Kết quả
+        </button>
+
+        <p class="mt-4 bg-green-100 p-3" id="result-score">👉</p>
+      </div>
+
+      <!-- Bài 2 -->
+      <div class="bg-gray-100 rounded-lg shadow-lg p-6 mb-6">
+        <h1 class="text-lg font-bold">🔋 Tính tiền điện</h1>
+
+        <input
+          type="text"
+          placeholder="Nhập họ tên"
+          id="inputName"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Nhập số kw"
+          id="inputElectricity"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <button
+          class="bg-blue-500 text-white px-4 py-2 m-2 rounded-md hover:bg-blue-800"
+          id="button-electricity"
+        >
+          Tính tiền điện
+        </button>
+
+        <p class="mt-4 bg-green-100 p-3" id="result-electricity">👉</p>
+      </div>
+      <!-- Bài 3 -->
+      <div class="bg-gray-100 rounded-lg shadow-lg p-6 mb-6">
+        <h1 class="text-lg font-bold">💰 Tính thuế thu nhập cá nhân</h1>
+
+        <input
+          type="text"
+          placeholder="Nhập họ tên"
+          id="inputName1"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Tổng thu nhập năm"
+          id="inputIncome"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Số người phụ thuộc"
+          id="inputFam"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <button
+          class="bg-blue-500 text-white px-4 py-2 m-2 rounded-md hover:bg-blue-800"
+          id="button-tax"
+        >
+          Tính tiền thuế
+        </button>
+
+        <p class="mt-4 bg-green-100 p-3" id="result-tax">👉</p>
+      </div>
+      <!-- Bài 4 -->
+      <div class="bg-gray-100 rounded-lg shadow-lg p-6 mb-6">
+        <h1 class="text-lg font-bold">🕸️ Tính tiền cáp</h1>
+
+        <select
+          id="customerType"
+          onchange="handleCustomerType()"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        >
+          <option value="">Chọn loại khách hàng</option>
+          <option value="residential">Nhà Dân</option>
+          <option value="business">Doanh Nghiệp</option>
+        </select>
+
+        <input
+          type="text"
+          placeholder="Nhập mã khách hàng"
+          id="inputCustomer"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <input
+          type="number"
+          placeholder="Số kênh cao cấp"
+          id="inputChannel"
+          class="w-full p-2 border border-gray-400 rounded-md m-2"
+        />
+
+        <button
+          class="bg-blue-500 text-white px-4 py-2 m-2 rounded-md hover:bg-blue-800"
+          id="button-tivi"
+        >
+          Tính tiền cáp
+        </button>
+
+        <p class="mt-4 bg-green-100 p-3" id="result-tivi">👉</p>
+      </div>
+    </div>
+    <script src="./js/javascript.js"></script>
+  </body>
 </html>
